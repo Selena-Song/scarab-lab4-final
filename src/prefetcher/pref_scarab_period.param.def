@@ -1,0 +1,13 @@
+/* Disabled unless selected in the per-level prefetcher instance list. */
+DEF_PARAM(scarab_reg_d_degree, SCARAB_REG_D_DEGREE, uns, uns, 1, )
+DEF_PARAM(scarab_reg_d_lookahead, SCARAB_REG_D_LOOKAHEAD, uns, uns, 2, )
+DEF_PARAM(scarab_reg_d_confidence, SCARAB_REG_D_CONFIDENCE, uns, uns, 4, )
+DEF_PARAM(scarab_reg_d_adaptive, SCARAB_REG_D_ADAPTIVE, Flag, Flag, TRUE, )
+DEF_PARAM(scarab_reg_d_window, SCARAB_REG_D_WINDOW, uns, uns, 128, )
+DEF_PARAM(scarab_reg_m_degree, SCARAB_REG_M_DEGREE, uns, uns, 2, )
+DEF_PARAM(scarab_reg_m_lookahead, SCARAB_REG_M_LOOKAHEAD, uns, uns, 8, )
+DEF_PARAM(scarab_reg_m_confidence, SCARAB_REG_M_CONFIDENCE, uns, uns, 4, )
+DEF_PARAM(scarab_reg_m_adaptive, SCARAB_REG_M_ADAPTIVE, Flag, Flag, TRUE, )
+DEF_PARAM(scarab_reg_m_window, SCARAB_REG_M_WINDOW, uns, uns, 128, )
+DEF_PARAM(scarab_reg_d_all_periods, SCARAB_REG_D_ALL_PERIODS, Flag, Flag, FALSE, )
+DEF_PARAM(scarab_reg_m_all_periods, SCARAB_REG_M_ALL_PERIODS, Flag, Flag, FALSE, )
